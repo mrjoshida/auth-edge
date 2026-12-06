@@ -1,0 +1,22 @@
+{
+  "output": {
+    "filePath": "repomix-auth-edge.xml",
+    "style": "xml"
+  },
+  "ignore": {
+    "useGitignore": true,
+    "customPatterns": [
+      "node_modules/**",
+      "dist/**",
+      ".git/**",
+      "coverage/**",
+      "**/*.svg",
+      "**/.env*",
+      "**/.dev.vars",
+      "**/*.pem",
+      "**/*.key",
+      "package-lock.json",
+      "repomix-*.xml"
+    ]
+  }
+}

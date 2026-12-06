@@ -26,7 +26,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "lint": "tsc --noEmit",
-    "prepare": "npm run build"
+    "prepare": "npm run build",
+    "pack:all": "repomix . -o repomix-auth-edge.xml"
   },
   "keywords": [
     "jwt",
